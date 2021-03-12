@@ -45,14 +45,18 @@
        `}`
      `},`
    `},`
+
    `ui: {`
      `loading: true/false,`
      `modal: true/false,`
      `watch-progress ???`
    `},`
+
    `errors: {`
      `login: ["Invalid username/password"]`
    `},`
+
    `session: { currentUserId: 7 }`
+
  `}`
 
