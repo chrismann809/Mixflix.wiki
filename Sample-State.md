@@ -3,15 +3,10 @@
    `entities: {`
 
      `movies: {`
-
        `1: {`
-
          `id: 1,`
-
          `title: "Big Hero 6",`
-
          `img_url: ""`
-
        `},`
        `2: {`
          `id: 2,`
