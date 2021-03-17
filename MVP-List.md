@@ -1,5 +1,5 @@
-1. **Hosting on Heroku**
-2. **New account creation, login, and guest/demo login**
+1. **Hosting on Heroku** [3/15] 
+2. **New account creation, login, and guest/demo login** 
 3. **Display Videos**
 * Homepage displays list of videos available
 * User can hover over a video to view a demo and add it to 'My List'
