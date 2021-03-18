@@ -16,65 +16,66 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## movies
+## videos
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
 |title|string|not null|
 |description|string|not null|
+|season_id|integer||
+|video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## actors
+## movies
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|name|string|not null|
+|video_id|integer||
+|rating|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## movie_castings
+## tv_episodes
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|director_id|integer|not null|
-|actor_id|integer|not null|
-|movie_id|integer|not null|
+|video_id|integer||
+|season_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## tv_show_castings
+## tv_seasons
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|director_id|integer|not null|
-|actor_id|integer|not null|
-|tv_show_id|integer|not null|
+|tv_show_id|integer||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## liked_movies
+## tv_shows
+
+|column name|data type|details|
+|-----------|---------|-------|
+|id|integer|not null, primary key|
+|title|string|not null|
+|rating|string|not null|
+|description|string|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## my_list
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
 |liker_id|integer|not null|
-|movie_id|integer|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-## liked_tv_shows
-
-|column name|data type|details|
-|-----------|---------|-------|
-|id|integer|not null, primary key|
-|director_id|integer|not null|
-|actor_id|integer|not null|
-|tv_show_id|integer|not null|
+|movie_id|integer||
+|tv_series_id|integer||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
