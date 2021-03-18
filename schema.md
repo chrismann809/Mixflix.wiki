@@ -64,7 +64,17 @@
 |id|integer|not null, primary key|
 |title|string|not null|
 |rating|string|not null|
+|genre_id|integer|not null|
 |description|string|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## genres
+
+|column name|data type|details|
+|-----------|---------|-------|
+|id|integer|not null, primary key|
+|name|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
