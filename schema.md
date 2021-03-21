@@ -23,51 +23,11 @@
 |id|integer|not null, primary key|
 |title|string|not null|
 |description|string|not null|
-|season_id|integer||
+|genre_id|integer|not null|
 |video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## movies
-
-|column name|data type|details|
-|-----------|---------|-------|
-|id|integer|not null, primary key|
-|video_id|integer||
-|rating|string|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-## tv_episodes
-
-|column name|data type|details|
-|-----------|---------|-------|
-|id|integer|not null, primary key|
-|video_id|integer||
-|season_id|integer|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-## tv_seasons
-
-|column name|data type|details|
-|-----------|---------|-------|
-|id|integer|not null, primary key|
-|tv_show_id|integer||
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-## tv_shows
-
-|column name|data type|details|
-|-----------|---------|-------|
-|id|integer|not null, primary key|
-|title|string|not null|
-|rating|string|not null|
-|genre_id|integer|not null|
-|description|string|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
 
 ## genres
 
@@ -78,14 +38,13 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## my_list
+## liked_videos
 
 |column name|data type|details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
 |liker_id|integer|not null|
-|movie_id|integer||
-|tv_series_id|integer||
+|video_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
